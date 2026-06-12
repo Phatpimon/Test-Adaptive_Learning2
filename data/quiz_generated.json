@@ -1,0 +1,3487 @@
+{
+  "meta": {
+    "title": "ข้อสอบจากเนื้อหาจริง (varied templates)",
+    "audience": "เด็กอายุ 9-10 ปี (ป.3-4)",
+    "note": "ออกเฉพาะ subtype ที่หัวข้อมีวัตถุดิบพอ ใช้หลายรูปแบบคำถาม simulator เว้นไว้ทำ minigame"
+  },
+  "items": [
+    {
+      "quiz_id": "Q-1.1.1-001",
+      "lesson_id": "1.1.1",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"เจ้าของร้าน\" คือ คนที่คิดอยากขายของ แล้วลงมือเปิดร้านเอง ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "เจ้าของร้าน คือ คนที่คิดอยากขายของ แล้วลงมือเปิดร้านเอง",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.1.1-002",
+      "lesson_id": "1.1.1",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"คนที่คิดอยากขายของ แล้วลงมือเปิดร้านเอง\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "เจ้าของร้าน"
+          },
+          {
+            "option_id": "b",
+            "label": "ลูกค้า"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "เจ้าของร้าน คือ คนที่คิดอยากขายของ แล้วลงมือเปิดร้านเอง",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.1.1-003",
+      "lesson_id": "1.1.1",
+      "main_type": "choice",
+      "sub_type": "choice_4_options",
+      "question": "สิ่งที่เป็น \"คนที่คิดอยากขายของ แล้วลงมือเปิดร้านเอง\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "ลูกค้า",
+            "option_id": "a"
+          },
+          {
+            "label": "สินค้า",
+            "option_id": "b"
+          },
+          {
+            "label": "บริการ",
+            "option_id": "c"
+          },
+          {
+            "label": "เจ้าของร้าน",
+            "option_id": "d"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "d"
+      },
+      "explanation": "เจ้าของร้าน คือ คนที่คิดอยากขายของ แล้วลงมือเปิดร้านเอง",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.1.1-004",
+      "lesson_id": "1.1.1",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ คนที่คิดอยากขายของ แล้วลงมือเปิดร้านเอง",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "เจ้าของร้าน"
+          },
+          {
+            "option_id": "b",
+            "label": "บริการ"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ เจ้าของร้าน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.1.1-005",
+      "lesson_id": "1.1.1",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ คนที่คิดอยากขายของ แล้วลงมือเปิดร้านเอง",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "ลูกค้า",
+            "option_id": "a"
+          },
+          {
+            "label": "บริการ",
+            "option_id": "b"
+          },
+          {
+            "label": "เจ้าของร้าน",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "c"
+      },
+      "explanation": "คำที่เติมคือ เจ้าของร้าน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.1.1-006",
+      "lesson_id": "1.1.1",
+      "main_type": "matching",
+      "sub_type": "match_word_meaning_4",
+      "question": "จับคู่คำกับความหมายให้ถูกต้อง",
+      "media": null,
+      "payload": {
+        "match_kind": "word_meaning",
+        "left_items": [
+          {
+            "item_id": "L1",
+            "label": "เจ้าของร้าน"
+          },
+          {
+            "item_id": "L2",
+            "label": "ลูกค้า"
+          },
+          {
+            "item_id": "L3",
+            "label": "สินค้า"
+          },
+          {
+            "item_id": "L4",
+            "label": "บริการ"
+          }
+        ],
+        "right_items": [
+          {
+            "item_id": "R1",
+            "label": "คนที่คิดอยากขายของ แล้วลงมือเปิดร้านเอง"
+          },
+          {
+            "item_id": "R2",
+            "label": "คนที่เอาเงินมาให้เรา เพื่อแลกกับของที่เขาอยากได้"
+          },
+          {
+            "item_id": "R3",
+            "label": "ของที่จ่ายเงินแล้วถือกลับบ้านได้"
+          },
+          {
+            "item_id": "R4",
+            "label": "สิ่งที่จ่ายเงินแล้วถือกลับบ้านไม่ได้"
+          }
+        ]
+      },
+      "answer": [
+        {
+          "left_id": "L1",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R2"
+        },
+        {
+          "left_id": "L3",
+          "right_id": "R3"
+        },
+        {
+          "left_id": "L4",
+          "right_id": "R4"
+        }
+      ],
+      "explanation": "ทบทวนคำสำคัญในบทเรียน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.1.2-001",
+      "lesson_id": "1.1.2",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "การเป็นเจ้าของร้าน คือ การลงมือทำร้านขายของเป็นของตัวเอง ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.1.3-001",
+      "lesson_id": "1.1.3",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"บริการ\" คือ คนที่เปิดร้านขายของ ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "b"
+      },
+      "explanation": "ไม่ใช่ \"คนที่เปิดร้านขายของ\" คือ เจ้าของร้าน ต่างหาก",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.1.3-002",
+      "lesson_id": "1.1.3",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"คนที่เปิดร้านขายของ\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "ลูกค้า"
+          },
+          {
+            "option_id": "a",
+            "label": "เจ้าของร้าน"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "เจ้าของร้าน คือ คนที่เปิดร้านขายของ",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.1.3-003",
+      "lesson_id": "1.1.3",
+      "main_type": "choice",
+      "sub_type": "choice_4_options",
+      "question": "สิ่งที่เป็น \"คนที่เปิดร้านขายของ\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "เจ้าของร้าน",
+            "option_id": "a"
+          },
+          {
+            "label": "บริการ",
+            "option_id": "b"
+          },
+          {
+            "label": "สินค้า",
+            "option_id": "c"
+          },
+          {
+            "label": "ลูกค้า",
+            "option_id": "d"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "เจ้าของร้าน คือ คนที่เปิดร้านขายของ",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.1.3-004",
+      "lesson_id": "1.1.3",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ คนที่เปิดร้านขายของ (เป็นหัวหน้าร้าน)",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "ลูกค้า"
+          },
+          {
+            "option_id": "a",
+            "label": "เจ้าของร้าน"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ เจ้าของร้าน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.1.3-005",
+      "lesson_id": "1.1.3",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ คนที่เปิดร้านขายของ (เป็นหัวหน้าร้าน)",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "เจ้าของร้าน",
+            "option_id": "a"
+          },
+          {
+            "label": "สินค้า",
+            "option_id": "b"
+          },
+          {
+            "label": "บริการ",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ เจ้าของร้าน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.1.3-006",
+      "lesson_id": "1.1.3",
+      "main_type": "matching",
+      "sub_type": "match_word_meaning_2",
+      "question": "จับคู่คำกับความหมายให้ถูกต้อง",
+      "media": null,
+      "payload": {
+        "match_kind": "word_meaning",
+        "left_items": [
+          {
+            "item_id": "L1",
+            "label": "เจ้าของร้าน"
+          },
+          {
+            "item_id": "L2",
+            "label": "ลูกค้า"
+          }
+        ],
+        "right_items": [
+          {
+            "item_id": "R1",
+            "label": "คนที่เปิดร้านขายของ"
+          },
+          {
+            "item_id": "R2",
+            "label": "คนที่เอาเงินมาให้เรา เพื่อแลกกับของที่เขาอยากได้"
+          }
+        ]
+      },
+      "answer": [
+        {
+          "left_id": "L1",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R2"
+        }
+      ],
+      "explanation": "ทบทวนความหมายของคำในบทเรียน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.1.3-007",
+      "lesson_id": "1.1.3",
+      "main_type": "matching",
+      "sub_type": "match_word_meaning_4",
+      "question": "จับคู่คำกับความหมายให้ถูกต้อง",
+      "media": null,
+      "payload": {
+        "match_kind": "word_meaning",
+        "left_items": [
+          {
+            "item_id": "L1",
+            "label": "เจ้าของร้าน"
+          },
+          {
+            "item_id": "L2",
+            "label": "ลูกค้า"
+          },
+          {
+            "item_id": "L3",
+            "label": "สินค้า"
+          },
+          {
+            "item_id": "L4",
+            "label": "บริการ"
+          }
+        ],
+        "right_items": [
+          {
+            "item_id": "R1",
+            "label": "คนที่เปิดร้านขายของ"
+          },
+          {
+            "item_id": "R2",
+            "label": "คนที่เอาเงินมาให้เรา เพื่อแลกกับของที่เขาอยากได้"
+          },
+          {
+            "item_id": "R3",
+            "label": "ของที่จ่ายเงินแล้วถือกลับบ้านได้"
+          },
+          {
+            "item_id": "R4",
+            "label": "สิ่งที่จ่ายเงินแล้วถือกลับบ้านไม่ได้"
+          }
+        ]
+      },
+      "answer": [
+        {
+          "left_id": "L1",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R2"
+        },
+        {
+          "left_id": "L3",
+          "right_id": "R3"
+        },
+        {
+          "left_id": "L4",
+          "right_id": "R4"
+        }
+      ],
+      "explanation": "ทบทวนคำสำคัญในบทเรียน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.1.3-008",
+      "lesson_id": "1.1.3",
+      "main_type": "matching",
+      "sub_type": "match_word_image_2",
+      "question": "จับคู่คำกับภาพให้ถูกต้อง",
+      "media": null,
+      "payload": {
+        "match_kind": "word_image",
+        "left_items": [
+          {
+            "item_id": "L1",
+            "label": "สินค้า"
+          },
+          {
+            "item_id": "L2",
+            "label": "บริการ"
+          }
+        ],
+        "right_items": [
+          {
+            "item_id": "R1",
+            "image_url": "",
+            "alt_text": "ภาพขนม"
+          },
+          {
+            "item_id": "R2",
+            "image_url": "",
+            "alt_text": "ภาพตัดผม"
+          }
+        ]
+      },
+      "answer": [
+        {
+          "left_id": "L1",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R2"
+        }
+      ],
+      "explanation": "จับคู่คำกับภาพตัวอย่าง",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.1.4-001",
+      "lesson_id": "1.1.4",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "เจ้าของร้านเก่ง ๆ มักมีนิสัยแบบนี้ ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-1.2.1-001",
+      "lesson_id": "1.2.1",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "ร้านขายของมีหลายแบบ แต่จำง่าย ๆ มี 3 แบบ ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-1.2.2-001",
+      "lesson_id": "1.2.2",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "เจ้าของร้านเก่ง ๆ หลายคน เริ่มจากของเล็ก ๆ ใกล้ตัว ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-1.2.3-001",
+      "lesson_id": "1.2.3",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "ของขายดี ๆ มักซ่อนอยู่ในเรื่องที่เราเจอทุกวัน ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-1.3.1-001",
+      "lesson_id": "1.3.1",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "ตอนนี้เรามีของอยากขายหลายอย่าง เราต้องเลือกอันที่ดีที่สุดมาทำจริง ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "advance"
+    },
+    {
+      "quiz_id": "Q-2.1.1-001",
+      "lesson_id": "2.1.1",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"แผนร้าน\" คือ ของที่เราคิดว่า จะขายอะไร ให้ใคร และช่วยเขาเรื่องอะไร ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "b"
+      },
+      "explanation": "ไม่ใช่ \"ของที่เราคิดว่า จะขายอะไร ให้ใคร และช่วยเขาเรื่องอะไร\" คือ ของขายดี ต่างหาก",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-2.1.1-002",
+      "lesson_id": "2.1.1",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"ของที่เราคิดว่า จะขายอะไร ให้ใคร และช่วยเขาเรื่องอะไร\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "การช่วยกันคิด"
+          },
+          {
+            "option_id": "a",
+            "label": "ของขายดี"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ของขายดี คือ ของที่เราคิดว่า จะขายอะไร ให้ใคร และช่วยเขาเรื่องอะไร",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-2.1.1-003",
+      "lesson_id": "2.1.1",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ ของที่เราคิดว่า จะขายอะไร ให้ใคร และช่วยเขาเรื่องอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "แผนร้าน"
+          },
+          {
+            "option_id": "a",
+            "label": "ของขายดี"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ ของขายดี",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-2.1.1-004",
+      "lesson_id": "2.1.1",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ ของที่เราคิดว่า จะขายอะไร ให้ใคร และช่วยเขาเรื่องอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "ของขายดี",
+            "option_id": "a"
+          },
+          {
+            "label": "แผนร้าน",
+            "option_id": "b"
+          },
+          {
+            "label": "การช่วยกันคิด",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ ของขายดี",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-2.1.2-001",
+      "lesson_id": "2.1.2",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "การคิดให้ตรงใจคนซื้อ คือ การคิดของขายโดยนึกถึงคนซื้อก่อน ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-2.1.3-001",
+      "lesson_id": "2.1.3",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "คนซื้อจะจ่ายเงิน ก็ต่อเมื่อ เราช่วยเขาหรือทำให้เขาสบายขึ้น ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-2.2.1-001",
+      "lesson_id": "2.2.1",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"การช่วยกันคิด\" คือ คิดของขายออกมาเยอะ ๆ ก่อน ยังไม่ต้องตัดสินว่าดีหรือไม่ดี ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "การช่วยกันคิด คือ คิดของขายออกมาเยอะ ๆ ก่อน ยังไม่ต้องตัดสินว่าดีหรือไม่ดี",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-2.2.1-002",
+      "lesson_id": "2.2.1",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"คิดของขายออกมาเยอะ ๆ ก่อน ยังไม่ต้องตัดสินว่าดีหรือไม่ดี\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "แผนร้าน"
+          },
+          {
+            "option_id": "a",
+            "label": "การช่วยกันคิด"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "การช่วยกันคิด คือ คิดของขายออกมาเยอะ ๆ ก่อน ยังไม่ต้องตัดสินว่าดีหรือไม่ดี",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-2.2.1-003",
+      "lesson_id": "2.2.1",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ คิดของขายออกมาเยอะ ๆ ก่อน ยังไม่ต้องตัดสินว่าดีหรือไม่ดี",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "แผนร้าน"
+          },
+          {
+            "option_id": "a",
+            "label": "การช่วยกันคิด"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ การช่วยกันคิด",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-2.2.1-004",
+      "lesson_id": "2.2.1",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ คิดของขายออกมาเยอะ ๆ ก่อน ยังไม่ต้องตัดสินว่าดีหรือไม่ดี",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "แผนร้าน",
+            "option_id": "a"
+          },
+          {
+            "label": "การช่วยกันคิด",
+            "option_id": "b"
+          },
+          {
+            "label": "ของขายดี",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "b"
+      },
+      "explanation": "คำที่เติมคือ การช่วยกันคิด",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-2.2.2-001",
+      "lesson_id": "2.2.2",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "ก่อนขาย เราต้องรู้จักคนซื้อก่อนว่า เขาเป็นใคร ชอบอะไร ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-2.2.3-001",
+      "lesson_id": "2.2.3",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "พอรู้ว่าคนซื้ออยากได้อะไรแล้ว ก็คิดวิธีช่วยเขา ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-2.2.4-001",
+      "lesson_id": "2.2.4",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"แผนร้าน\" คือ การจดไว้ว่า ร้านเราจะทำอะไรบ้าง เหมือนแผนที่ของร้าน ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "แผนร้าน คือ การจดไว้ว่า ร้านเราจะทำอะไรบ้าง เหมือนแผนที่ของร้าน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-2.2.4-002",
+      "lesson_id": "2.2.4",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"การจดไว้ว่า ร้านเราจะทำอะไรบ้าง เหมือนแผนที่ของร้าน\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "ของขายดี"
+          },
+          {
+            "option_id": "a",
+            "label": "แผนร้าน"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "แผนร้าน คือ การจดไว้ว่า ร้านเราจะทำอะไรบ้าง เหมือนแผนที่ของร้าน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-2.2.4-003",
+      "lesson_id": "2.2.4",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ การจดไว้ว่า ร้านเราจะทำอะไรบ้าง เหมือนแผนที่ของร้าน",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "การช่วยกันคิด"
+          },
+          {
+            "option_id": "a",
+            "label": "แผนร้าน"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ แผนร้าน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-2.2.4-004",
+      "lesson_id": "2.2.4",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ การจดไว้ว่า ร้านเราจะทำอะไรบ้าง เหมือนแผนที่ของร้าน",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "แผนร้าน",
+            "option_id": "a"
+          },
+          {
+            "label": "การช่วยกันคิด",
+            "option_id": "b"
+          },
+          {
+            "label": "ของขายดี",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ แผนร้าน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-2.3.1-001",
+      "lesson_id": "2.3.1",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "พอมีของหลายอย่าง เราให้คะแนนแต่ละอันได้ เพื่อช่วยเลือก ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "advance"
+    },
+    {
+      "quiz_id": "Q-3.1.1-001",
+      "lesson_id": "3.1.1",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "การบอกให้คนรู้จักร้าน คือ การทำให้คนรู้ว่าร้านเราอยู่ไหน และอยากมาซื้อของเรา ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-3.1.2-001",
+      "lesson_id": "3.1.2",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"หน้าตาของร้าน\" คือ กลุ่มคนที่น่าจะอยากซื้อของเรามากที่สุด ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "b"
+      },
+      "explanation": "ไม่ใช่ \"กลุ่มคนที่น่าจะอยากซื้อของเรามากที่สุด\" คือ คนซื้อหลัก ต่างหาก",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-3.1.2-002",
+      "lesson_id": "3.1.2",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"กลุ่มคนที่น่าจะอยากซื้อของเรามากที่สุด\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "คนซื้อหลัก"
+          },
+          {
+            "option_id": "b",
+            "label": "ภาพจำของร้าน"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คนซื้อหลัก คือ กลุ่มคนที่น่าจะอยากซื้อของเรามากที่สุด",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-3.1.2-003",
+      "lesson_id": "3.1.2",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ กลุ่มคนที่น่าจะอยากซื้อของเรามากที่สุด",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "หน้าตาของร้าน"
+          },
+          {
+            "option_id": "a",
+            "label": "คนซื้อหลัก"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ คนซื้อหลัก",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-3.1.2-004",
+      "lesson_id": "3.1.2",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ กลุ่มคนที่น่าจะอยากซื้อของเรามากที่สุด",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "หน้าตาของร้าน",
+            "option_id": "a"
+          },
+          {
+            "label": "คนซื้อหลัก",
+            "option_id": "b"
+          },
+          {
+            "label": "ภาพจำของร้าน",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "b"
+      },
+      "explanation": "คำที่เติมคือ คนซื้อหลัก",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-3.1.3-001",
+      "lesson_id": "3.1.3",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"ภาพจำของร้าน\" คือ สิ่งที่คนนึกถึง เวลาเห็นร้านของเรา ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ภาพจำของร้าน คือ สิ่งที่คนนึกถึง เวลาเห็นร้านของเรา",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-3.1.3-002",
+      "lesson_id": "3.1.3",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"สิ่งที่คนนึกถึง เวลาเห็นร้านของเรา\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "คนซื้อหลัก"
+          },
+          {
+            "option_id": "a",
+            "label": "ภาพจำของร้าน"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ภาพจำของร้าน คือ สิ่งที่คนนึกถึง เวลาเห็นร้านของเรา",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-3.1.3-003",
+      "lesson_id": "3.1.3",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ สิ่งที่คนนึกถึง เวลาเห็นร้านของเรา",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ภาพจำของร้าน"
+          },
+          {
+            "option_id": "b",
+            "label": "หน้าตาของร้าน"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ ภาพจำของร้าน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-3.1.3-004",
+      "lesson_id": "3.1.3",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ สิ่งที่คนนึกถึง เวลาเห็นร้านของเรา",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "ภาพจำของร้าน",
+            "option_id": "a"
+          },
+          {
+            "label": "หน้าตาของร้าน",
+            "option_id": "b"
+          },
+          {
+            "label": "คนซื้อหลัก",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ ภาพจำของร้าน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-3.2.1-001",
+      "lesson_id": "3.2.1",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "การเลือกกลุ่มคนซื้อ คือ การเจาะจงว่า เราจะขายให้ใครเป็นหลัก ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-3.2.2-001",
+      "lesson_id": "3.2.2",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"หน้าตาของร้าน\" คือ สิ่งที่ทำให้คนจำร้านเราได้ ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "หน้าตาของร้าน คือ สิ่งที่ทำให้คนจำร้านเราได้",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-3.2.2-002",
+      "lesson_id": "3.2.2",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"สิ่งที่ทำให้คนจำร้านเราได้\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "คนซื้อหลัก"
+          },
+          {
+            "option_id": "a",
+            "label": "หน้าตาของร้าน"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "หน้าตาของร้าน คือ สิ่งที่ทำให้คนจำร้านเราได้",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-3.2.2-003",
+      "lesson_id": "3.2.2",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ สิ่งที่ทำให้คนจำร้านเราได้",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "หน้าตาของร้าน"
+          },
+          {
+            "option_id": "b",
+            "label": "คนซื้อหลัก"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ หน้าตาของร้าน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-3.2.2-004",
+      "lesson_id": "3.2.2",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ สิ่งที่ทำให้คนจำร้านเราได้",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "ภาพจำของร้าน",
+            "option_id": "a"
+          },
+          {
+            "label": "คนซื้อหลัก",
+            "option_id": "b"
+          },
+          {
+            "label": "หน้าตาของร้าน",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "c"
+      },
+      "explanation": "คำที่เติมคือ หน้าตาของร้าน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-3.2.3-001",
+      "lesson_id": "3.2.3",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "เราบอกข่าวร้านให้คนรู้จักได้หลายที่ ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-3.2.4-001",
+      "lesson_id": "3.2.4",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "เราใช้มือถือช่วยบอกข่าวร้าน ให้คนรู้จักและอยากซื้อของเราได้ ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-3.3.1-001",
+      "lesson_id": "3.3.1",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "วิธีบอกข่าวที่ดี ต้องเหมาะกับคนซื้อ เงินที่มี และของที่เราขาย ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "advance"
+    },
+    {
+      "quiz_id": "Q-4.1.1-001",
+      "lesson_id": "4.1.1",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"รายได้\" คือ เงินทั้งหมดที่เข้าร้านเรา จากการขายของ ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "รายได้ คือ เงินทั้งหมดที่เข้าร้านเรา จากการขายของ",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.1-002",
+      "lesson_id": "4.1.1",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"เงินทั้งหมดที่เข้าร้านเรา จากการขายของ\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "รายได้"
+          },
+          {
+            "option_id": "b",
+            "label": "วางแผนใช้เงิน"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "รายได้ คือ เงินทั้งหมดที่เข้าร้านเรา จากการขายของ",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.1-003",
+      "lesson_id": "4.1.1",
+      "main_type": "choice",
+      "sub_type": "choice_4_options",
+      "question": "สิ่งที่เป็น \"เงินทั้งหมดที่เข้าร้านเรา จากการขายของ\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "รายได้",
+            "option_id": "a"
+          },
+          {
+            "label": "เงินเก็บ",
+            "option_id": "b"
+          },
+          {
+            "label": "เก็บเงิน",
+            "option_id": "c"
+          },
+          {
+            "label": "กำไร",
+            "option_id": "d"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "รายได้ คือ เงินทั้งหมดที่เข้าร้านเรา จากการขายของ",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.1-004",
+      "lesson_id": "4.1.1",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ เงินทั้งหมดที่เข้าร้านเรา จากการขายของ",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "รายได้"
+          },
+          {
+            "option_id": "b",
+            "label": "เงินเก็บ"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ รายได้",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.1-005",
+      "lesson_id": "4.1.1",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ เงินทั้งหมดที่เข้าร้านเรา จากการขายของ",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "รายได้",
+            "option_id": "a"
+          },
+          {
+            "label": "เงินเก็บ",
+            "option_id": "b"
+          },
+          {
+            "label": "ต่อยอดเงิน",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ รายได้",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.1-006",
+      "lesson_id": "4.1.1",
+      "main_type": "matching",
+      "sub_type": "match_word_meaning_4",
+      "question": "จับคู่คำกับความหมายให้ถูกต้อง",
+      "media": null,
+      "payload": {
+        "match_kind": "word_meaning",
+        "left_items": [
+          {
+            "item_id": "L1",
+            "label": "รายได้"
+          },
+          {
+            "item_id": "L2",
+            "label": "เงินที่จ่ายออกไป"
+          },
+          {
+            "item_id": "L3",
+            "label": "เงินเก็บ"
+          },
+          {
+            "item_id": "L4",
+            "label": "ทุน"
+          }
+        ],
+        "right_items": [
+          {
+            "item_id": "R1",
+            "label": "เงินทั้งหมดที่เข้าร้านเรา จากการขายของ"
+          },
+          {
+            "item_id": "R2",
+            "label": "เงินที่เราต้องจ่าย เพื่อให้ร้านขายของได้"
+          },
+          {
+            "item_id": "R3",
+            "label": "เงินที่เราเก็บไว้ ไม่ใช้ทันที เผื่อไว้ใช้ตอนจำเป็น"
+          },
+          {
+            "item_id": "R4",
+            "label": "เงินที่ใช้ทำของ 1 ชิ้น"
+          }
+        ]
+      },
+      "answer": [
+        {
+          "left_id": "L1",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R2"
+        },
+        {
+          "left_id": "L3",
+          "right_id": "R3"
+        },
+        {
+          "left_id": "L4",
+          "right_id": "R4"
+        }
+      ],
+      "explanation": "ทบทวนคำสำคัญในบทเรียน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.2-001",
+      "lesson_id": "4.1.2",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"เงินที่จ่ายออกไป\" คือ เงินที่เราต้องจ่าย เพื่อให้ร้านขายของได้ ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "เงินที่จ่ายออกไป คือ เงินที่เราต้องจ่าย เพื่อให้ร้านขายของได้",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.2-002",
+      "lesson_id": "4.1.2",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"เงินที่เราต้องจ่าย เพื่อให้ร้านขายของได้\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "เงินที่จ่ายออกไป"
+          },
+          {
+            "option_id": "b",
+            "label": "กำไร"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "เงินที่จ่ายออกไป คือ เงินที่เราต้องจ่าย เพื่อให้ร้านขายของได้",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.2-003",
+      "lesson_id": "4.1.2",
+      "main_type": "choice",
+      "sub_type": "choice_4_options",
+      "question": "สิ่งที่เป็น \"เงินที่เราต้องจ่าย เพื่อให้ร้านขายของได้\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "ทุน",
+            "option_id": "a"
+          },
+          {
+            "label": "เงินเก็บ",
+            "option_id": "b"
+          },
+          {
+            "label": "เงินที่จ่ายออกไป",
+            "option_id": "c"
+          },
+          {
+            "label": "เก็บเงิน",
+            "option_id": "d"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "c"
+      },
+      "explanation": "เงินที่จ่ายออกไป คือ เงินที่เราต้องจ่าย เพื่อให้ร้านขายของได้",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.2-004",
+      "lesson_id": "4.1.2",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ เงินที่เราต้องจ่าย เพื่อให้ร้านขายของได้",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "ต่อยอดเงิน"
+          },
+          {
+            "option_id": "a",
+            "label": "เงินที่จ่ายออกไป"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ เงินที่จ่ายออกไป",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.2-005",
+      "lesson_id": "4.1.2",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ เงินที่เราต้องจ่าย เพื่อให้ร้านขายของได้",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "เก็บเงิน",
+            "option_id": "a"
+          },
+          {
+            "label": "เงินเก็บ",
+            "option_id": "b"
+          },
+          {
+            "label": "เงินที่จ่ายออกไป",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "c"
+      },
+      "explanation": "คำที่เติมคือ เงินที่จ่ายออกไป",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.2-006",
+      "lesson_id": "4.1.2",
+      "main_type": "matching",
+      "sub_type": "match_word_meaning_4",
+      "question": "จับคู่คำกับความหมายให้ถูกต้อง",
+      "media": null,
+      "payload": {
+        "match_kind": "word_meaning",
+        "left_items": [
+          {
+            "item_id": "L1",
+            "label": "เงินที่จ่ายออกไป"
+          },
+          {
+            "item_id": "L2",
+            "label": "รายได้"
+          },
+          {
+            "item_id": "L3",
+            "label": "เงินเก็บ"
+          },
+          {
+            "item_id": "L4",
+            "label": "ทุน"
+          }
+        ],
+        "right_items": [
+          {
+            "item_id": "R1",
+            "label": "เงินที่เราต้องจ่าย เพื่อให้ร้านขายของได้"
+          },
+          {
+            "item_id": "R2",
+            "label": "เงินทั้งหมดที่เข้าร้านเรา จากการขายของ"
+          },
+          {
+            "item_id": "R3",
+            "label": "เงินที่เราเก็บไว้ ไม่ใช้ทันที เผื่อไว้ใช้ตอนจำเป็น"
+          },
+          {
+            "item_id": "R4",
+            "label": "เงินที่ใช้ทำของ 1 ชิ้น"
+          }
+        ]
+      },
+      "answer": [
+        {
+          "left_id": "L1",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R2"
+        },
+        {
+          "left_id": "L3",
+          "right_id": "R3"
+        },
+        {
+          "left_id": "L4",
+          "right_id": "R4"
+        }
+      ],
+      "explanation": "ทบทวนคำสำคัญในบทเรียน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.3-001",
+      "lesson_id": "4.1.3",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"เงินเก็บ\" คือ เงินที่เราเก็บไว้ ไม่ใช้ทันที เผื่อไว้ใช้ตอนจำเป็น ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "เงินเก็บ คือ เงินที่เราเก็บไว้ ไม่ใช้ทันที เผื่อไว้ใช้ตอนจำเป็น",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.3-002",
+      "lesson_id": "4.1.3",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"เงินที่เราเก็บไว้ ไม่ใช้ทันที เผื่อไว้ใช้ตอนจำเป็น\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "เงินเก็บ"
+          },
+          {
+            "option_id": "b",
+            "label": "กำไร"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "เงินเก็บ คือ เงินที่เราเก็บไว้ ไม่ใช้ทันที เผื่อไว้ใช้ตอนจำเป็น",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.3-003",
+      "lesson_id": "4.1.3",
+      "main_type": "choice",
+      "sub_type": "choice_4_options",
+      "question": "สิ่งที่เป็น \"เงินที่เราเก็บไว้ ไม่ใช้ทันที เผื่อไว้ใช้ตอนจำเป็น\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "วางแผนใช้เงิน",
+            "option_id": "a"
+          },
+          {
+            "label": "เงินเก็บ",
+            "option_id": "b"
+          },
+          {
+            "label": "ต่อยอดเงิน",
+            "option_id": "c"
+          },
+          {
+            "label": "กำไร",
+            "option_id": "d"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "b"
+      },
+      "explanation": "เงินเก็บ คือ เงินที่เราเก็บไว้ ไม่ใช้ทันที เผื่อไว้ใช้ตอนจำเป็น",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.3-004",
+      "lesson_id": "4.1.3",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ เงินที่เราเก็บไว้ ไม่ใช้ทันที เผื่อไว้ใช้ตอนจำเป็น",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "เก็บเงิน"
+          },
+          {
+            "option_id": "a",
+            "label": "เงินเก็บ"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ เงินเก็บ",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.3-005",
+      "lesson_id": "4.1.3",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ เงินที่เราเก็บไว้ ไม่ใช้ทันที เผื่อไว้ใช้ตอนจำเป็น",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "เงินเก็บ",
+            "option_id": "a"
+          },
+          {
+            "label": "วางแผนใช้เงิน",
+            "option_id": "b"
+          },
+          {
+            "label": "เก็บเงิน",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ เงินเก็บ",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.3-006",
+      "lesson_id": "4.1.3",
+      "main_type": "matching",
+      "sub_type": "match_word_meaning_4",
+      "question": "จับคู่คำกับความหมายให้ถูกต้อง",
+      "media": null,
+      "payload": {
+        "match_kind": "word_meaning",
+        "left_items": [
+          {
+            "item_id": "L1",
+            "label": "เงินเก็บ"
+          },
+          {
+            "item_id": "L2",
+            "label": "รายได้"
+          },
+          {
+            "item_id": "L3",
+            "label": "เงินที่จ่ายออกไป"
+          },
+          {
+            "item_id": "L4",
+            "label": "ทุน"
+          }
+        ],
+        "right_items": [
+          {
+            "item_id": "R1",
+            "label": "เงินที่เราเก็บไว้ ไม่ใช้ทันที เผื่อไว้ใช้ตอนจำเป็น"
+          },
+          {
+            "item_id": "R2",
+            "label": "เงินทั้งหมดที่เข้าร้านเรา จากการขายของ"
+          },
+          {
+            "item_id": "R3",
+            "label": "เงินที่เราต้องจ่าย เพื่อให้ร้านขายของได้"
+          },
+          {
+            "item_id": "R4",
+            "label": "เงินที่ใช้ทำของ 1 ชิ้น"
+          }
+        ]
+      },
+      "answer": [
+        {
+          "left_id": "L1",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R2"
+        },
+        {
+          "left_id": "L3",
+          "right_id": "R3"
+        },
+        {
+          "left_id": "L4",
+          "right_id": "R4"
+        }
+      ],
+      "explanation": "ทบทวนคำสำคัญในบทเรียน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.4-001",
+      "lesson_id": "4.1.4",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"กำไร\" คือ เงินที่ใช้ทำของ 1 ชิ้น ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "b"
+      },
+      "explanation": "ไม่ใช่ \"เงินที่ใช้ทำของ 1 ชิ้น\" คือ ทุน ต่างหาก",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.4-002",
+      "lesson_id": "4.1.4",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"เงินที่ใช้ทำของ 1 ชิ้น\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ทุน"
+          },
+          {
+            "option_id": "b",
+            "label": "เงินที่จ่ายออกไป"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทุน คือ เงินที่ใช้ทำของ 1 ชิ้น",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.4-003",
+      "lesson_id": "4.1.4",
+      "main_type": "choice",
+      "sub_type": "choice_4_options",
+      "question": "สิ่งที่เป็น \"เงินที่ใช้ทำของ 1 ชิ้น\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "เงินเก็บ",
+            "option_id": "a"
+          },
+          {
+            "label": "ทุน",
+            "option_id": "b"
+          },
+          {
+            "label": "เก็บเงิน",
+            "option_id": "c"
+          },
+          {
+            "label": "รายได้",
+            "option_id": "d"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "b"
+      },
+      "explanation": "ทุน คือ เงินที่ใช้ทำของ 1 ชิ้น",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.4-004",
+      "lesson_id": "4.1.4",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ เงินที่ใช้ทำของ 1 ชิ้น",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ทุน"
+          },
+          {
+            "option_id": "b",
+            "label": "ต่อยอดเงิน"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ ทุน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.4-005",
+      "lesson_id": "4.1.4",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ เงินที่ใช้ทำของ 1 ชิ้น",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "ต่อยอดเงิน",
+            "option_id": "a"
+          },
+          {
+            "label": "ทุน",
+            "option_id": "b"
+          },
+          {
+            "label": "เก็บเงิน",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "b"
+      },
+      "explanation": "คำที่เติมคือ ทุน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.4-006",
+      "lesson_id": "4.1.4",
+      "main_type": "matching",
+      "sub_type": "match_word_meaning_4",
+      "question": "จับคู่คำกับความหมายให้ถูกต้อง",
+      "media": null,
+      "payload": {
+        "match_kind": "word_meaning",
+        "left_items": [
+          {
+            "item_id": "L1",
+            "label": "ทุน"
+          },
+          {
+            "item_id": "L2",
+            "label": "รายได้"
+          },
+          {
+            "item_id": "L3",
+            "label": "เงินที่จ่ายออกไป"
+          },
+          {
+            "item_id": "L4",
+            "label": "เงินเก็บ"
+          }
+        ],
+        "right_items": [
+          {
+            "item_id": "R1",
+            "label": "เงินที่ใช้ทำของ 1 ชิ้น"
+          },
+          {
+            "item_id": "R2",
+            "label": "เงินทั้งหมดที่เข้าร้านเรา จากการขายของ"
+          },
+          {
+            "item_id": "R3",
+            "label": "เงินที่เราต้องจ่าย เพื่อให้ร้านขายของได้"
+          },
+          {
+            "item_id": "R4",
+            "label": "เงินที่เราเก็บไว้ ไม่ใช้ทันที เผื่อไว้ใช้ตอนจำเป็น"
+          }
+        ]
+      },
+      "answer": [
+        {
+          "left_id": "L1",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R2"
+        },
+        {
+          "left_id": "L3",
+          "right_id": "R3"
+        },
+        {
+          "left_id": "L4",
+          "right_id": "R4"
+        }
+      ],
+      "explanation": "ทบทวนคำสำคัญในบทเรียน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.5-001",
+      "lesson_id": "4.1.5",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"ต่อยอดเงิน\" คือ เงินที่เหลือ หลังเอาเงินที่ขายได้ ลบ เงินที่จ่ายออกไป ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "b"
+      },
+      "explanation": "ไม่ใช่ \"เงินที่เหลือ หลังเอาเงินที่ขายได้ ลบ เงินที่จ่ายออกไป\" คือ กำไร ต่างหาก",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.5-002",
+      "lesson_id": "4.1.5",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"เงินที่เหลือ หลังเอาเงินที่ขายได้ ลบ เงินที่จ่ายออกไป\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "เงินที่จ่ายออกไป"
+          },
+          {
+            "option_id": "a",
+            "label": "กำไร"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "กำไร คือ เงินที่เหลือ หลังเอาเงินที่ขายได้ ลบ เงินที่จ่ายออกไป",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.5-003",
+      "lesson_id": "4.1.5",
+      "main_type": "choice",
+      "sub_type": "choice_4_options",
+      "question": "สิ่งที่เป็น \"เงินที่เหลือ หลังเอาเงินที่ขายได้ ลบ เงินที่จ่ายออกไป\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "เงินเก็บ",
+            "option_id": "a"
+          },
+          {
+            "label": "วางแผนใช้เงิน",
+            "option_id": "b"
+          },
+          {
+            "label": "ทุน",
+            "option_id": "c"
+          },
+          {
+            "label": "กำไร",
+            "option_id": "d"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "d"
+      },
+      "explanation": "กำไร คือ เงินที่เหลือ หลังเอาเงินที่ขายได้ ลบ เงินที่จ่ายออกไป",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.5-004",
+      "lesson_id": "4.1.5",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ เงินที่เหลือ หลังเอาเงินที่ขายได้ ลบ เงินที่จ่ายออกไป",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "กำไร"
+          },
+          {
+            "option_id": "b",
+            "label": "ต่อยอดเงิน"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ กำไร",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.5-005",
+      "lesson_id": "4.1.5",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ เงินที่เหลือ หลังเอาเงินที่ขายได้ ลบ เงินที่จ่ายออกไป",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "เงินที่จ่ายออกไป",
+            "option_id": "a"
+          },
+          {
+            "label": "รายได้",
+            "option_id": "b"
+          },
+          {
+            "label": "กำไร",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "c"
+      },
+      "explanation": "คำที่เติมคือ กำไร",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.1.5-006",
+      "lesson_id": "4.1.5",
+      "main_type": "matching",
+      "sub_type": "match_word_meaning_4",
+      "question": "จับคู่คำกับความหมายให้ถูกต้อง",
+      "media": null,
+      "payload": {
+        "match_kind": "word_meaning",
+        "left_items": [
+          {
+            "item_id": "L1",
+            "label": "กำไร"
+          },
+          {
+            "item_id": "L2",
+            "label": "รายได้"
+          },
+          {
+            "item_id": "L3",
+            "label": "เงินที่จ่ายออกไป"
+          },
+          {
+            "item_id": "L4",
+            "label": "เงินเก็บ"
+          }
+        ],
+        "right_items": [
+          {
+            "item_id": "R1",
+            "label": "เงินที่เหลือ หลังเอาเงินที่ขายได้ ลบ เงินที่จ่ายออกไป"
+          },
+          {
+            "item_id": "R2",
+            "label": "เงินทั้งหมดที่เข้าร้านเรา จากการขายของ"
+          },
+          {
+            "item_id": "R3",
+            "label": "เงินที่เราต้องจ่าย เพื่อให้ร้านขายของได้"
+          },
+          {
+            "item_id": "R4",
+            "label": "เงินที่เราเก็บไว้ ไม่ใช้ทันที เผื่อไว้ใช้ตอนจำเป็น"
+          }
+        ]
+      },
+      "answer": [
+        {
+          "left_id": "L1",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R2"
+        },
+        {
+          "left_id": "L3",
+          "right_id": "R3"
+        },
+        {
+          "left_id": "L4",
+          "right_id": "R4"
+        }
+      ],
+      "explanation": "ทบทวนคำสำคัญในบทเรียน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-4.2.1-001",
+      "lesson_id": "4.2.1",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"ทุน\" คือ การคิดไว้ก่อนว่า เงินที่มีจะเอาไปทำอะไรบ้าง ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "b"
+      },
+      "explanation": "ไม่ใช่ \"การคิดไว้ก่อนว่า เงินที่มีจะเอาไปทำอะไรบ้าง\" คือ วางแผนใช้เงิน ต่างหาก",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-4.2.1-002",
+      "lesson_id": "4.2.1",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"การคิดไว้ก่อนว่า เงินที่มีจะเอาไปทำอะไรบ้าง\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "ต่อยอดเงิน"
+          },
+          {
+            "option_id": "a",
+            "label": "วางแผนใช้เงิน"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "วางแผนใช้เงิน คือ การคิดไว้ก่อนว่า เงินที่มีจะเอาไปทำอะไรบ้าง",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-4.2.1-003",
+      "lesson_id": "4.2.1",
+      "main_type": "choice",
+      "sub_type": "choice_4_options",
+      "question": "สิ่งที่เป็น \"การคิดไว้ก่อนว่า เงินที่มีจะเอาไปทำอะไรบ้าง\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "วางแผนใช้เงิน",
+            "option_id": "a"
+          },
+          {
+            "label": "เงินที่จ่ายออกไป",
+            "option_id": "b"
+          },
+          {
+            "label": "กำไร",
+            "option_id": "c"
+          },
+          {
+            "label": "ต่อยอดเงิน",
+            "option_id": "d"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "วางแผนใช้เงิน คือ การคิดไว้ก่อนว่า เงินที่มีจะเอาไปทำอะไรบ้าง",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-4.2.1-004",
+      "lesson_id": "4.2.1",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ การคิดไว้ก่อนว่า เงินที่มีจะเอาไปทำอะไรบ้าง",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "กำไร"
+          },
+          {
+            "option_id": "a",
+            "label": "วางแผนใช้เงิน"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ วางแผนใช้เงิน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-4.2.1-005",
+      "lesson_id": "4.2.1",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ การคิดไว้ก่อนว่า เงินที่มีจะเอาไปทำอะไรบ้าง",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "วางแผนใช้เงิน",
+            "option_id": "a"
+          },
+          {
+            "label": "เงินเก็บ",
+            "option_id": "b"
+          },
+          {
+            "label": "กำไร",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ วางแผนใช้เงิน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-4.2.1-006",
+      "lesson_id": "4.2.1",
+      "main_type": "matching",
+      "sub_type": "match_word_meaning_4",
+      "question": "จับคู่คำกับความหมายให้ถูกต้อง",
+      "media": null,
+      "payload": {
+        "match_kind": "word_meaning",
+        "left_items": [
+          {
+            "item_id": "L1",
+            "label": "วางแผนใช้เงิน"
+          },
+          {
+            "item_id": "L2",
+            "label": "รายได้"
+          },
+          {
+            "item_id": "L3",
+            "label": "เงินที่จ่ายออกไป"
+          },
+          {
+            "item_id": "L4",
+            "label": "เงินเก็บ"
+          }
+        ],
+        "right_items": [
+          {
+            "item_id": "R1",
+            "label": "การคิดไว้ก่อนว่า เงินที่มีจะเอาไปทำอะไรบ้าง"
+          },
+          {
+            "item_id": "R2",
+            "label": "เงินทั้งหมดที่เข้าร้านเรา จากการขายของ"
+          },
+          {
+            "item_id": "R3",
+            "label": "เงินที่เราต้องจ่าย เพื่อให้ร้านขายของได้"
+          },
+          {
+            "item_id": "R4",
+            "label": "เงินที่เราเก็บไว้ ไม่ใช้ทันที เผื่อไว้ใช้ตอนจำเป็น"
+          }
+        ]
+      },
+      "answer": [
+        {
+          "left_id": "L1",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R2"
+        },
+        {
+          "left_id": "L3",
+          "right_id": "R3"
+        },
+        {
+          "left_id": "L4",
+          "right_id": "R4"
+        }
+      ],
+      "explanation": "ทบทวนคำสำคัญในบทเรียน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-4.2.2-001",
+      "lesson_id": "4.2.2",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "ก่อนซื้อของมาทำขาย ลองเทียบราคาหลาย ๆ ร้านก่อน ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-4.2.3-001",
+      "lesson_id": "4.2.3",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "มาลองคิดเลขกัน! จำไว้: กำไร = (ราคาขาย × จำนวนที่ขายได้) − ทุนทั้งหมด ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-4.2.4-001",
+      "lesson_id": "4.2.4",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"เก็บเงิน\" คือ การเก็บเงินไว้ให้ปลอดภัย ใช้ตอนจำเป็น ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "เก็บเงิน คือ การเก็บเงินไว้ให้ปลอดภัย ใช้ตอนจำเป็น",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-4.2.4-002",
+      "lesson_id": "4.2.4",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"การเก็บเงินไว้ให้ปลอดภัย ใช้ตอนจำเป็น\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "กำไร"
+          },
+          {
+            "option_id": "a",
+            "label": "เก็บเงิน"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "เก็บเงิน คือ การเก็บเงินไว้ให้ปลอดภัย ใช้ตอนจำเป็น",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-4.2.4-003",
+      "lesson_id": "4.2.4",
+      "main_type": "choice",
+      "sub_type": "choice_4_options",
+      "question": "สิ่งที่เป็น \"การเก็บเงินไว้ให้ปลอดภัย ใช้ตอนจำเป็น\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "เก็บเงิน",
+            "option_id": "a"
+          },
+          {
+            "label": "ทุน",
+            "option_id": "b"
+          },
+          {
+            "label": "วางแผนใช้เงิน",
+            "option_id": "c"
+          },
+          {
+            "label": "เงินเก็บ",
+            "option_id": "d"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "เก็บเงิน คือ การเก็บเงินไว้ให้ปลอดภัย ใช้ตอนจำเป็น",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-4.2.4-004",
+      "lesson_id": "4.2.4",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ การเก็บเงินไว้ให้ปลอดภัย ใช้ตอนจำเป็น",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "รายได้"
+          },
+          {
+            "option_id": "a",
+            "label": "เก็บเงิน"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ เก็บเงิน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-4.2.4-005",
+      "lesson_id": "4.2.4",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ การเก็บเงินไว้ให้ปลอดภัย ใช้ตอนจำเป็น",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "รายได้",
+            "option_id": "a"
+          },
+          {
+            "label": "เก็บเงิน",
+            "option_id": "b"
+          },
+          {
+            "label": "เงินที่จ่ายออกไป",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "b"
+      },
+      "explanation": "คำที่เติมคือ เก็บเงิน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-4.2.4-006",
+      "lesson_id": "4.2.4",
+      "main_type": "matching",
+      "sub_type": "match_word_meaning_2",
+      "question": "จับคู่คำกับความหมายให้ถูกต้อง",
+      "media": null,
+      "payload": {
+        "match_kind": "word_meaning",
+        "left_items": [
+          {
+            "item_id": "L1",
+            "label": "เก็บเงิน"
+          },
+          {
+            "item_id": "L2",
+            "label": "ต่อยอดเงิน"
+          }
+        ],
+        "right_items": [
+          {
+            "item_id": "R1",
+            "label": "การเก็บเงินไว้ให้ปลอดภัย ใช้ตอนจำเป็น"
+          },
+          {
+            "item_id": "R2",
+            "label": "การเอาเงินไปทำให้งอกเงยขึ้น"
+          }
+        ]
+      },
+      "answer": [
+        {
+          "left_id": "L1",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R2"
+        }
+      ],
+      "explanation": "ทบทวนความหมายของคำในบทเรียน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-4.2.4-007",
+      "lesson_id": "4.2.4",
+      "main_type": "matching",
+      "sub_type": "match_word_meaning_4",
+      "question": "จับคู่คำกับความหมายให้ถูกต้อง",
+      "media": null,
+      "payload": {
+        "match_kind": "word_meaning",
+        "left_items": [
+          {
+            "item_id": "L1",
+            "label": "เก็บเงิน"
+          },
+          {
+            "item_id": "L2",
+            "label": "ต่อยอดเงิน"
+          },
+          {
+            "item_id": "L3",
+            "label": "รายได้"
+          },
+          {
+            "item_id": "L4",
+            "label": "เงินที่จ่ายออกไป"
+          }
+        ],
+        "right_items": [
+          {
+            "item_id": "R1",
+            "label": "การเก็บเงินไว้ให้ปลอดภัย ใช้ตอนจำเป็น"
+          },
+          {
+            "item_id": "R2",
+            "label": "การเอาเงินไปทำให้งอกเงยขึ้น"
+          },
+          {
+            "item_id": "R3",
+            "label": "เงินทั้งหมดที่เข้าร้านเรา จากการขายของ"
+          },
+          {
+            "item_id": "R4",
+            "label": "เงินที่เราต้องจ่าย เพื่อให้ร้านขายของได้"
+          }
+        ]
+      },
+      "answer": [
+        {
+          "left_id": "L1",
+          "right_id": "R1"
+        },
+        {
+          "left_id": "L2",
+          "right_id": "R2"
+        },
+        {
+          "left_id": "L3",
+          "right_id": "R3"
+        },
+        {
+          "left_id": "L4",
+          "right_id": "R4"
+        }
+      ],
+      "explanation": "ทบทวนคำสำคัญในบทเรียน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-4.3.1-001",
+      "lesson_id": "4.3.1",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "ใช้เงินอย่างคิดก่อนใช้ คือ ทุกครั้งก่อนจ่าย ให้คิดว่า จำเป็น หรือ แค่อยากได้ ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "advance"
+    },
+    {
+      "quiz_id": "Q-5.1.1-001",
+      "lesson_id": "5.1.1",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "เราเอาเครื่องมือในมือถือและคอมพิวเตอร์ มาช่วยให้ร้านทำงานง่ายขึ้นและขายได้มากขึ้นได้ ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-5.1.2-001",
+      "lesson_id": "5.1.2",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"ขายของผ่านมือถือ\" คือ การซื้อขายของกันในมือถือ โดยไม่ต้องเจอหน้ากัน ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ขายของผ่านมือถือ คือ การซื้อขายของกันในมือถือ โดยไม่ต้องเจอหน้ากัน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-5.1.2-002",
+      "lesson_id": "5.1.2",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"การซื้อขายของกันในมือถือ โดยไม่ต้องเจอหน้ากัน\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "เอไอ"
+          },
+          {
+            "option_id": "a",
+            "label": "ขายของผ่านมือถือ"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ขายของผ่านมือถือ คือ การซื้อขายของกันในมือถือ โดยไม่ต้องเจอหน้ากัน",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-5.1.2-003",
+      "lesson_id": "5.1.2",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ การซื้อขายของกันในมือถือ โดยไม่ต้องเจอหน้ากัน",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "เอไอ"
+          },
+          {
+            "option_id": "a",
+            "label": "ขายของผ่านมือถือ"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ ขายของผ่านมือถือ",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-5.1.2-004",
+      "lesson_id": "5.1.2",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ การซื้อขายของกันในมือถือ โดยไม่ต้องเจอหน้ากัน",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "เอไอ",
+            "option_id": "a"
+          },
+          {
+            "label": "การขายของในมือถือ",
+            "option_id": "b"
+          },
+          {
+            "label": "ขายของผ่านมือถือ",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "c"
+      },
+      "explanation": "คำที่เติมคือ ขายของผ่านมือถือ",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-5.1.3-001",
+      "lesson_id": "5.1.3",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"เอไอ\" คือ คอมพิวเตอร์ที่คิดเก่ง และช่วยทำงานให้เราได้ ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "เอไอ คือ คอมพิวเตอร์ที่คิดเก่ง และช่วยทำงานให้เราได้",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-5.1.3-002",
+      "lesson_id": "5.1.3",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"คอมพิวเตอร์ที่คิดเก่ง และช่วยทำงานให้เราได้\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "ขายของผ่านมือถือ"
+          },
+          {
+            "option_id": "a",
+            "label": "เอไอ"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "เอไอ คือ คอมพิวเตอร์ที่คิดเก่ง และช่วยทำงานให้เราได้",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-5.1.3-003",
+      "lesson_id": "5.1.3",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ คอมพิวเตอร์ที่คิดเก่ง และช่วยทำงานให้เราได้",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "เอไอ"
+          },
+          {
+            "option_id": "b",
+            "label": "การขายของในมือถือ"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ เอไอ",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-5.1.3-004",
+      "lesson_id": "5.1.3",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ คอมพิวเตอร์ที่คิดเก่ง และช่วยทำงานให้เราได้",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "เอไอ",
+            "option_id": "a"
+          },
+          {
+            "label": "ขายของผ่านมือถือ",
+            "option_id": "b"
+          },
+          {
+            "label": "การขายของในมือถือ",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ เอไอ",
+      "difficulty": "beginner"
+    },
+    {
+      "quiz_id": "Q-5.2.1-001",
+      "lesson_id": "5.2.1",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "มีเครื่องมือในมือถือหลายอย่างที่ช่วยให้ขายของง่ายขึ้น ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-5.2.2-001",
+      "lesson_id": "5.2.2",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "\"เอไอ\" คือ การเอาของไปขายผ่านมือถือหรือคอมพิวเตอร์ ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "b"
+      },
+      "explanation": "ไม่ใช่ \"การเอาของไปขายผ่านมือถือหรือคอมพิวเตอร์\" คือ การขายของในมือถือ ต่างหาก",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-5.2.2-002",
+      "lesson_id": "5.2.2",
+      "main_type": "choice",
+      "sub_type": "choice_2_options",
+      "question": "สิ่งที่เป็น \"การเอาของไปขายผ่านมือถือหรือคอมพิวเตอร์\" เรียกว่าอะไร",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "เอไอ"
+          },
+          {
+            "option_id": "a",
+            "label": "การขายของในมือถือ"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "การขายของในมือถือ คือ การเอาของไปขายผ่านมือถือหรือคอมพิวเตอร์",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-5.2.2-003",
+      "lesson_id": "5.2.2",
+      "main_type": "fill_blank",
+      "sub_type": "fill_2_options",
+      "question": "___ คือ การเอาของไปขายผ่านมือถือหรือคอมพิวเตอร์",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "b",
+            "label": "ขายของผ่านมือถือ"
+          },
+          {
+            "option_id": "a",
+            "label": "การขายของในมือถือ"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ การขายของในมือถือ",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-5.2.2-004",
+      "lesson_id": "5.2.2",
+      "main_type": "fill_blank",
+      "sub_type": "fill_3_options",
+      "question": "___ คือ การเอาของไปขายผ่านมือถือหรือคอมพิวเตอร์",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "label": "การขายของในมือถือ",
+            "option_id": "a"
+          },
+          {
+            "label": "ขายของผ่านมือถือ",
+            "option_id": "b"
+          },
+          {
+            "label": "เอไอ",
+            "option_id": "c"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "คำที่เติมคือ การขายของในมือถือ",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-5.2.3-001",
+      "lesson_id": "5.2.3",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "เอไอช่วยงานขายของเราได้หลายอย่าง ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "intermediate"
+    },
+    {
+      "quiz_id": "Q-5.3.1-001",
+      "lesson_id": "5.3.1",
+      "main_type": "choice",
+      "sub_type": "choice_true_false",
+      "question": "เครื่องมือมีเยอะ แต่ไม่ต้องใช้ทุกอย่าง เลือกที่เหมาะกับร้านเราพอ ใช่หรือไม่",
+      "media": null,
+      "payload": {
+        "options": [
+          {
+            "option_id": "a",
+            "label": "ใช่"
+          },
+          {
+            "option_id": "b",
+            "label": "ไม่ใช่"
+          }
+        ]
+      },
+      "answer": {
+        "correct_option_id": "a"
+      },
+      "explanation": "ทบทวนจากเนื้อหาในบทเรียน",
+      "difficulty": "advance"
+    }
+  ]
+}

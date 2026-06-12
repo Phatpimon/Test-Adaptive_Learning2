@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# เก็บผลลัพธ์ตัวอย่างไว้ดูได้ แต่ไม่ผูกมัด — ลบบรรทัดล่างออกถ้าอยาก commit outputs
+outputs/*.png
+outputs/*.json
